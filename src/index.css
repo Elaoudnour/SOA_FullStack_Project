@@ -1,0 +1,235 @@
+/* Global container */
+.app-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 30px;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+}
+
+/* Title */
+.app-title {
+  text-align: center;
+  color: #1f2937;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+/* Button group */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.button-group button {
+  background: linear-gradient(90deg, #4f46e5, #3b82f6);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.button-group button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+/* Output container */
+.output-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Card style for each output */
+.output-container > div {
+  background: white;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  min-width: 350px;
+  max-width: 700px;
+}
+
+/* Preformatted output style */
+pre {
+  background-color: #f1f5f9;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 0.95rem;
+  color: #111827;
+}
+
+/* Input fields */
+.output-container input[type="number"] {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  margin-right: 10px;
+  width: 120px;
+  transition: all 0.3s ease;
+}
+
+.output-container input[type="number"]:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 5px rgba(59, 130, 246, 0.5);
+}
+
+/* Load buttons */
+.output-container button {
+  background: linear-gradient(90deg, #10b981, #14b8a6);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.output-container button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+}
+
+table th, table td {
+  padding: 12px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+table th {
+  background: #f8fafc;
+  font-weight: bold;
+}
+
+.summary-card {
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  margin-right: 10px;
+}
+
+.stats-summary {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.array-display {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.array-item {
+  padding: 8px 0;
+  font-size: 17px;
+}
+
+.metric-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 160px;
+  padding: 18px;
+  gap: 6px;
+}
+
+.metric-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  color: #475569;
+}
+.array-display {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  font-size: 1rem;
+  color: #1e293b;
+}
+
+.array-display li {
+  padding: 6px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.array-display li:last-child {
+  border-bottom: none;
+}
+
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.styled-table th {
+  background: #1e293b;
+  color: #fff;
+  padding: 10px;
+  text-align: left;
+}
+
+.styled-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.styled-table tr:hover {
+  background: #f1f5f9;
+}
+
+/* metric cards */
+.stats-summary {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.metric-card {
+  padding: 18px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  min-width: 180px;
+}
+
+.metric-value {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.metric-label {
+  font-size: 0.9rem;
+  color: #475569;
+}
+
+
